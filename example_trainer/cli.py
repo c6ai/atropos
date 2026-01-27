@@ -14,7 +14,7 @@ from .config import TrainingConfig
 def parse_args() -> argparse.Namespace:
     """
     Parse command-line arguments for the GRPO trainer.
-    
+
     Returns:
         Parsed arguments namespace
     """
@@ -231,10 +231,10 @@ def parse_args() -> argparse.Namespace:
 def config_from_args(args: argparse.Namespace) -> TrainingConfig:
     """
     Build a TrainingConfig from parsed CLI arguments.
-    
+
     Args:
         args: Parsed argparse namespace
-        
+
     Returns:
         TrainingConfig instance
     """
@@ -268,4 +268,3 @@ def config_from_args(args: argparse.Namespace) -> TrainingConfig:
         benchmark=getattr(args, "benchmark", False),
         atropos_url=getattr(args, "atropos_url", "http://localhost:8000"),
     )
-
